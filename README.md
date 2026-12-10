@@ -1,6 +1,9 @@
 # **Programming Portfolio**
 A Portfolio showcasing my skills!
 
+## About the Creator
+This portfolio is made by Tarphip! I am an aspiring Video Game Developer, with experience in story writing. I'd like to think that from a young age I had the strange ability to write decently, creating in depth imaginative scenarios all within my head, and wanting to portray them into game ideas and story concepts. 
+
 ## Projects
 Under here are many different projects I have worked on.
 

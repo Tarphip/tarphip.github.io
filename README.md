@@ -24,7 +24,7 @@ This was a project about showcasing understandings of different Java functions.
 
 ### Project 4.) Website DEMO
 This project introduced me to how creating websites works!
-<img width="550" height="400" alt="Website SC" src="https://github.com/user-attachments/assets/a86f0ae1-db11-4864-b07c-047b8697d610" />
+<img width="550" height="300" alt="Website SC" src="https://github.com/user-attachments/assets/a86f0ae1-db11-4864-b07c-047b8697d610" />
 
 
 ### Project 5.) Final Project 

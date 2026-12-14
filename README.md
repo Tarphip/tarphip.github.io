@@ -14,7 +14,7 @@ This was an attempt at a clock gif using Processing.
 
 ### Project 2.) Wing Dings 
 This was a project I made where it created an HTML page showcasing my understanding of different langauges.
-<img width="550" height="475" alt="Screenshot 2026-10-12 144342" src="https://github.com/user-attachments/assets/33a63e09-0542-471a-a7da-493a363eafe6" />
+<img width="550" height="300" alt="Screenshot 2026-10-12 144342" src="https://github.com/user-attachments/assets/33a63e09-0542-471a-a7da-493a363eafe6" />
 
 
 ### Project 3.) Confetti
@@ -29,6 +29,6 @@ This project introduced me to how creating websites works!
 
 ### Project 5.) Final Project 
 This was the collective final project, showcasing all that I learned over the entirety of the course.
-<img width="550" height="400" alt="Project Screen Shot" src="https://github.com/user-attachments/assets/c13efaed-be6d-41fb-b2af-8054889a7d5a" />
+<img width="550" height="300" alt="Project Screen Shot" src="https://github.com/user-attachments/assets/c13efaed-be6d-41fb-b2af-8054889a7d5a" />
 
 

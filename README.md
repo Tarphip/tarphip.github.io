@@ -27,7 +27,7 @@ This project introduced me to how creating websites works!
 <img width="550" height="550" alt="Website SC" src="https://github.com/user-attachments/assets/a86f0ae1-db11-4864-b07c-047b8697d610" />
 
 
-### Project 4.) Final Project 
+### Project 5.) Final Project 
 This was the collective final project, showcasing all that I learned over the entirety of the course.
 <img width="550" height="550" alt="Project Screen Shot" src="https://github.com/user-attachments/assets/c13efaed-be6d-41fb-b2af-8054889a7d5a" />
 

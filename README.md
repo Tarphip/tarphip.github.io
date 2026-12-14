@@ -9,26 +9,26 @@ Under here are many different projects I have worked on.
 
 ### Project 1.) The Clock
 This was an attempt at a clock gif using Processing.
-<img width="550" height="550" alt="The Clock" src="https://github.com/user-attachments/assets/651d33d7-3a2c-424c-b236-eb434986022d" />
+<img width="550" height="500" alt="The Clock" src="https://github.com/user-attachments/assets/651d33d7-3a2c-424c-b236-eb434986022d" />
 
 
 ### Project 2.) Wing Dings 
 This was a project I made where it created an HTML page showcasing my understanding of different langauges.
-<img width="550" height="550" alt="Screenshot 2026-10-12 144342" src="https://github.com/user-attachments/assets/33a63e09-0542-471a-a7da-493a363eafe6" />
+<img width="550" height="475" alt="Screenshot 2026-10-12 144342" src="https://github.com/user-attachments/assets/33a63e09-0542-471a-a7da-493a363eafe6" />
 
 
 ### Project 3.) Confetti
 This was a project about showcasing understandings of different Java functions. 
-<img width="550" height="550" alt="Confetti Projecct" src="https://github.com/user-attachments/assets/d331db8d-c2a2-41fd-9a07-2c52be22430e" />
+<img width="550" height="300" alt="Confetti Projecct" src="https://github.com/user-attachments/assets/d331db8d-c2a2-41fd-9a07-2c52be22430e" />
 
 
 ### Project 4.) Website DEMO
 This project introduced me to how creating websites works!
-<img width="550" height="550" alt="Website SC" src="https://github.com/user-attachments/assets/a86f0ae1-db11-4864-b07c-047b8697d610" />
+<img width="550" height="400" alt="Website SC" src="https://github.com/user-attachments/assets/a86f0ae1-db11-4864-b07c-047b8697d610" />
 
 
 ### Project 5.) Final Project 
 This was the collective final project, showcasing all that I learned over the entirety of the course.
-<img width="550" height="550" alt="Project Screen Shot" src="https://github.com/user-attachments/assets/c13efaed-be6d-41fb-b2af-8054889a7d5a" />
+<img width="550" height="400" alt="Project Screen Shot" src="https://github.com/user-attachments/assets/c13efaed-be6d-41fb-b2af-8054889a7d5a" />
 
 
